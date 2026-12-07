@@ -30,7 +30,7 @@ PW began as a way to break stalemates in biblical textual criticism, where a rea
 | **Availability** | A candidate remains possible on the evidence as it stands. Nothing explicitly rules it out. |
 | **Comparative plausibility** | A candidate's relative likelihood once the evidence is weighed. A candidate can be available yet substantially less plausible if it needs costly assumptions to account for the features present. |
 
-**Example.** At Dyatlov Pass (1959), a Yeti remains *available*: nothing strictly rules it out, and it explains the hikers' panic. But it needs an extraordinary assumption with no evidence behind it. A chain of ordinary steps (a slab avalanche onto the tent, flight to the tree line, hypothermia, falls in a ravine) explains every feature, the strange ones included, at far lower cost. PW asks what probably happened, not what could have.
+**Example.** At Dyatlov Pass (1959), an Abominable Snowman remains *available*: nothing strictly rules it out, and it explains the hikers' panic. But it needs an extraordinary assumption with no evidence behind it. A chain of ordinary steps (a slab avalanche onto the tent, flight to the tree line, hypothermia, falls in a ravine) explains every feature, the strange ones included, at far lower cost. PW asks what probably happened, not what could have.
 
 ---
 
