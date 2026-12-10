@@ -445,5 +445,5 @@ whole approach aside, whenever they wish.
 
 ---
 
-*ELT-H v1.6 (Claude-Optimized) | Vir Multiplicis | November 2026*
+*ELT-H v1.7 (Claude-Optimized) | Vir Multiplicis | November 2026*
 *A collaborative working framework — tether, not cage.*
